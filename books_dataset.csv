@@ -1,0 +1,293 @@
+Title,Author,Genre,Year,Rating
+Pride and Prejudice,Jane Austen,Fiction / Classics,1813,4.5
+To Kill a Mockingbird,Harper Lee,Fiction / Classics,1960,4.7
+The Great Gatsby,F. Scott Fitzgerald,Fiction / Classics,1925,4.3
+1984,George Orwell,Fiction / Classics,1949,4.6
+Jane Eyre,Charlotte Brontë,Fiction / Classics,1847,4.2
+Wuthering Heights,Emily Brontë,Fiction / Classics,1847,4.1
+The Catcher in the Rye,J.D. Salinger,Fiction / Classics,1951,4.0
+Lord of the Flies,William Golding,Fiction / Classics,1954,4.2
+Of Mice and Men,John Steinbeck,Fiction / Classics,1937,4.4
+The Adventures of Huckleberry Finn,Mark Twain,Fiction / Classics,1884,4.3
+Brave New World,Aldous Huxley,Fiction / Classics,1932,4.5
+Animal Farm,George Orwell,Fiction / Classics,1945,4.4
+The Grapes of Wrath,John Steinbeck,Fiction / Classics,1939,4.6
+One Flew Over the Cuckoo's Nest,Ken Kesey,Fiction / Classics,1962,4.3
+Fahrenheit 451,Ray Bradbury,Fiction / Classics,1953,4.4
+The Picture of Dorian Gray,Oscar Wilde,Fiction / Classics,1890,4.2
+Dracula,Bram Stoker,Fiction / Horror,1897,4.1
+Frankenstein,Mary Shelley,Fiction / Horror,1818,4.0
+Heart of Darkness,Joseph Conrad,Fiction / Classics,1899,3.9
+The Time Machine,H.G. Wells,Science Fiction,1895,4.0
+Dune,Frank Herbert,Science Fiction,1965,4.9
+Foundation,Isaac Asimov,Science Fiction,1951,4.8
+Ender's Game,Orson Scott Card,Science Fiction,1985,4.7
+The Hitchhiker's Guide to the Galaxy,Douglas Adams,Science Fiction,1979,4.6
+Neuromancer,William Gibson,Science Fiction,1984,4.5
+The Martian,Andy Weir,Science Fiction,2011,4.6
+Ready Player One,Ernest Cline,Science Fiction,2011,4.4
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,1969,4.3
+Stranger in a Strange Land,Robert Heinlein,Science Fiction,1961,4.2
+I Robot,Isaac Asimov,Science Fiction,1950,4.5
+The Stars My Destination,Alfred Bester,Science Fiction,1956,4.4
+Hyperion,Dan Simmons,Science Fiction,1989,4.6
+Slaughterhouse-Five,Kurt Vonnegut,Science Fiction,1969,4.1
+The War of the Worlds,H.G. Wells,Science Fiction,1898,3.9
+A Wrinkle in Time,Madeleine L'Engle,Science Fiction,1962,4.2
+The Giver,Lois Lowry,Science Fiction,1993,4.1
+Divergent,Veronica Roth,Science Fiction,2011,4.3
+The Hunger Games,Suzanne Collins,Science Fiction,2008,4.5
+The Maze Runner,James Dashner,Science Fiction,2009,4.2
+I Am Legend,Richard Matheson,Science Fiction,1954,4.0
+The Fellowship of the Ring,J.R.R. Tolkien,Fiction / Fantasy,1954,4.8
+The Two Towers,J.R.R. Tolkien,Fiction / Fantasy,1954,4.7
+The Return of the King,J.R.R. Tolkien,Fiction / Fantasy,1955,4.6
+Harry Potter and the Philosopher's Stone,J.K. Rowling,Fiction / Fantasy,1997,4.8
+Harry Potter and the Chamber of Secrets,J.K. Rowling,Fiction / Fantasy,1998,4.7
+Harry Potter and the Prisoner of Azkaban,J.K. Rowling,Fiction / Fantasy,1999,4.6
+A Game of Thrones,George R.R. Martin,Fiction / Fantasy,1996,4.7
+A Clash of Kings,George R.R. Martin,Fiction / Fantasy,1998,4.6
+The Name of the Wind,Patrick Rothfuss,Fiction / Fantasy,2007,4.5
+The Way of Kings,Brandon Sanderson,Fiction / Fantasy,2010,4.6
+The Final Empire,Brandon Sanderson,Fiction / Fantasy,2006,4.5
+The Eye of the World,Robert Jordan,Fiction / Fantasy,1990,4.4
+The Great Hunt,Robert Jordan,Fiction / Fantasy,1990,4.3
+The Hobbit,J.R.R. Tolkien,Fiction / Fantasy,1937,4.7
+The Chronicles of Narnia,C.S. Lewis,Fiction / Fantasy,1950,4.5
+The Dark Tower,Stephen King,Fiction / Fantasy,1982,4.2
+American Gods,Neil Gaiman,Fiction / Fantasy,2001,4.3
+Good Omens,Terry Pratchett,Fiction / Fantasy,1990,4.4
+The Colour of Magic,Terry Pratchett,Fiction / Fantasy,1983,4.1
+The Magicians,Lev Grossman,Fiction / Fantasy,2009,4.0
+Gone Girl,Gillian Flynn,Mystery / Thriller,2012,4.2
+The Girl with the Dragon Tattoo,Stieg Larsson,Mystery / Thriller,2005,4.4
+The Da Vinci Code,Dan Brown,Mystery / Thriller,2003,4.1
+The Silence of the Lambs,Thomas Harris,Mystery / Thriller,1988,4.3
+The Shining,Stephen King,Fiction / Horror,1977,4.5
+Murder on the Orient Express,Agatha Christie,Mystery / Thriller,1934,4.3
+And Then There Were None,Agatha Christie,Mystery / Thriller,1939,4.4
+The Big Sleep,Raymond Chandler,Mystery / Thriller,1939,4.0
+The Maltese Falcon,Dashiell Hammett,Mystery / Thriller,1930,4.1
+In the Woods,Tana French,Mystery / Thriller,2007,4.2
+The Thursday Murder Club,Richard Osman,Mystery / Thriller,2020,4.3
+The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,Fiction / Romance,2017,4.4
+Where the Crawdads Sing,Delia Owens,Mystery / Thriller,2018,4.2
+The Guest List,Lucy Foley,Mystery / Thriller,2020,4.1
+The Silent Patient,Alex Michaelides,Mystery / Thriller,2019,4.3
+The Woman in the Window,A.J. Finn,Mystery / Thriller,2018,3.9
+Sharp Objects,Gillian Flynn,Mystery / Thriller,2006,4.0
+Big Little Lies,Liane Moriarty,Mystery / Thriller,2014,4.2
+The Handmaid's Tale,Margaret Atwood,Fiction / Dystopian,1985,4.1
+Rebecca,Daphne du Maurier,Mystery / Thriller,1938,4.2
+The Notebook,Nicholas Sparks,Fiction / Romance,1996,4.1
+Me Before You,Jojo Moyes,Fiction / Romance,2012,4.3
+The Fault in Our Stars,John Green,Fiction / Romance,2012,4.5
+Eleanor & Park,Rainbow Rowell,Fiction / Romance,2013,4.2
+Red Queen,Victoria Aveyard,Fiction / Fantasy,2015,4.4
+The Time Traveler's Wife,Audrey Niffenegger,Fiction / Romance,2003,4.0
+Outlander,Diana Gabaldon,Fiction / Romance,1991,4.3
+It Ends with Us,Colleen Hoover,Fiction / Romance,2016,4.2
+The Hating Game,Sally Thorne,Fiction / Romance,2016,4.1
+Beach Read,Emily Henry,Fiction / Romance,2020,4.0
+The Spanish Love Deception,Elena Armas,Fiction / Romance,2021,4.1
+People We Meet on Vacation,Emily Henry,Fiction / Romance,2021,4.2
+The Seven Moons of Maali Almeida,Shehan Karunatilaka,Fiction / Fantasy,2022,4.3
+Book Lovers,Emily Henry,Fiction / Romance,2022,4.0
+The Atlas Six,Olivie Blake,Fiction / Fantasy,2022,3.9
+Divine Might,Jenna Wolfhart,Fiction / Fantasy,2021,3.8
+From Blood and Ash,Jennifer L. Armentrout,Fiction / Fantasy,2020,4.2
+A Court of Thorns and Roses,Sarah J. Maas,Fiction / Fantasy,2015,4.1
+Throne of Glass,Sarah J. Maas,Fiction / Fantasy,2012,4.0
+Shadow and Bone,Leigh Bardugo,Fiction / Fantasy,2012,4.1
+The Alchemist,Paulo Coelho,Fiction / Philosophy,1988,4.2
+The Kite Runner,Khaled Hosseini,Fiction / Drama,2003,4.6
+Life of Pi,Yann Martel,Fiction / Adventure,2001,4.3
+The Help,Kathryn Stockett,Fiction / Historical,2009,4.4
+Water for Elephants,Sara Gruen,Fiction / Historical,2006,4.0
+The Book Thief,Markus Zusak,Fiction / Historical,2005,4.5
+Memoirs of a Geisha,Arthur Golden,Fiction / Historical,1997,4.2
+The Lovely Bones,Alice Sebold,Fiction / Drama,2002,4.1
+Eat Pray Love,Elizabeth Gilbert,Non-Fiction / Memoir,2006,3.8
+Wild,Cheryl Strayed,Non-Fiction / Memoir,2012,4.0
+Educated,Tara Westover,Non-Fiction / Memoir,2018,4.7
+Becoming,Michelle Obama,Non-Fiction / Biography,2018,4.5
+Steve Jobs,Walter Isaacson,Non-Fiction / Biography,2011,4.3
+The Devil Wears Prada,Lauren Weisberger,Fiction / Contemporary,2003,3.9
+Bridget Jones's Diary,Helen Fielding,Fiction / Romance,1996,3.7
+The Princess Diaries,Meg Cabot,Fiction / Young Adult,2000,4.0
+Twilight,Stephenie Meyer,Fiction / Romance,2005,4.1
+New Moon,Stephenie Meyer,Fiction / Romance,2006,3.9
+Eclipse,Stephenie Meyer,Fiction / Romance,2007,3.8
+Breaking Dawn,Stephenie Meyer,Fiction / Romance,2008,3.7
+Fifty Shades of Grey,E.L. James,Fiction / Romance,2011,3.5
+The Handmaid's Tale,Margaret Atwood,Fiction / Dystopian,1985,4.1
+Middlesex,Jeffrey Eugenides,Fiction / Literary,2002,4.2
+The Poisonwood Bible,Barbara Kingsolver,Fiction / Literary,1998,4.4
+Beloved,Toni Morrison,Fiction / Literary,1987,4.3
+The Color Purple,Alice Walker,Fiction / Literary,1982,4.5
+Their Eyes Were Watching God,Zora Neale Hurston,Fiction / Classics,1937,4.2
+Invisible Man,Ralph Ellison,Fiction / Classics,1952,4.1
+Native Son,Richard Wright,Fiction / Classics,1940,4.0
+Go Tell It on the Mountain,James Baldwin,Fiction / Classics,1953,3.9
+Giovanni's Room,James Baldwin,Fiction / Classics,1956,4.1
+If Beale Street Could Talk,James Baldwin,Fiction / Classics,1974,4.2
+The Fire Next Time,James Baldwin,Non-Fiction / Essays,1963,4.4
+I Know Why the Caged Bird Sings,Maya Angelou,Non-Fiction / Memoir,1969,4.3
+The Autobiography of Malcolm X,Malcolm X,Non-Fiction / Biography,1965,4.6
+Roots,Alex Haley,Non-Fiction / Historical,1976,4.5
+The Immortal Life of Henrietta Lacks,Rebecca Skloot,Non-Fiction / Science,2010,4.4
+Hidden Figures,Margot Lee Shetterly,Non-Fiction / History,2016,4.3
+Just Mercy,Bryan Stevenson,Non-Fiction / Social Justice,2014,4.7
+Between the World and Me,Ta-Nehisi Coates,Non-Fiction / Essays,2015,4.2
+The New Jim Crow,Michelle Alexander,Non-Fiction / Social Justice,2010,4.5
+White Fragility,Robin DiAngelo,Non-Fiction / Social Studies,2018,3.9
+How to Be an Antiracist,Ibram X. Kendi,Non-Fiction / Social Justice,2019,4.1
+Stamped,Jason Reynolds,Non-Fiction / Young Adult,2020,4.0
+The 7 Habits of Highly Effective People,Stephen R. Covey,Non-Fiction / Self-Help,1989,4.2
+Think and Grow Rich,Napoleon Hill,Non-Fiction / Self-Help,1937,4.0
+Rich Dad Poor Dad,Robert T. Kiyosaki,Non-Fiction / Finance,1997,3.8
+The 4-Hour Workweek,Timothy Ferriss,Non-Fiction / Business,2007,3.9
+Lean In,Sheryl Sandberg,Non-Fiction / Business,2013,4.0
+Option B,Sheryl Sandberg,Non-Fiction / Self-Help,2017,4.1
+Dare to Lead,Brené Brown,Non-Fiction / Leadership,2018,4.3
+The Power of Vulnerability,Brené Brown,Non-Fiction / Self-Help,2010,4.2
+Atomic Habits,James Clear,Non-Fiction / Self-Help,2018,4.6
+The Power of Now,Eckhart Tolle,Non-Fiction / Spirituality,1997,4.1
+A New Earth,Eckhart Tolle,Non-Fiction / Spirituality,2005,4.0
+The Four Agreements,Don Miguel Ruiz,Non-Fiction / Spirituality,1997,3.9
+Man's Search for Meaning,Viktor E. Frankl,Non-Fiction / Philosophy,1946,4.5
+When Breath Becomes Air,Paul Kalanithi,Non-Fiction / Memoir,2016,4.4
+Being Mortal,Atul Gawande,Non-Fiction / Medicine,2014,4.3
+The Immortalists,Chloe Benjamin,Fiction / Literary,2018,4.0
+Little Fires Everywhere,Celeste Ng,Fiction / Literary,2017,4.2
+Everything I Never Told You,Celeste Ng,Fiction / Literary,2014,4.1
+The Mothers,Brit Bennett,Fiction / Literary,2016,3.9
+The Vanishing Half,Brit Bennett,Fiction / Literary,2020,4.3
+Such a Pretty Girl,Laura Wiess,Fiction / Young Adult,2007,3.8
+Thirteen Reasons Why,Jay Asher,Fiction / Young Adult,2007,4.0
+The Perks of Being a Wallflower,Stephen Chbosky,Fiction / Young Adult,1999,4.2
+Looking for Alaska,John Green,Fiction / Young Adult,2005,4.1
+An Abundance of Katherines,John Green,Fiction / Young Adult,2006,3.9
+Paper Towns,John Green,Fiction / Young Adult,2008,4.0
+Will Grayson Will Grayson,John Green,Fiction / Young Adult,2010,3.8
+Turtles All the Way Down,John Green,Fiction / Young Adult,2017,3.9
+Miss Peregrine's Home for Peculiar Children,Ransom Riggs,Fiction / Fantasy,2011,4.1
+The Raven Boys,Maggie Stiefvater,Fiction / Fantasy,2012,4.0
+The Dream Thieves,Maggie Stiefvater,Fiction / Fantasy,2013,3.9
+Blue Lily Lily Blue,Maggie Stiefvater,Fiction / Fantasy,2014,4.0
+The Raven King,Maggie Stiefvater,Fiction / Fantasy,2016,3.8
+City of Bones,Cassandra Clare,Fiction / Fantasy,2007,3.9
+City of Ashes,Cassandra Clare,Fiction / Fantasy,2008,3.8
+City of Glass,Cassandra Clare,Fiction / Fantasy,2009,4.0
+City of Fallen Angels,Cassandra Clare,Fiction / Fantasy,2011,3.7
+City of Lost Souls,Cassandra Clare,Fiction / Fantasy,2012,3.8
+City of Heavenly Fire,Cassandra Clare,Fiction / Fantasy,2014,3.9
+Clockwork Angel,Cassandra Clare,Fiction / Fantasy,2010,4.0
+Clockwork Prince,Cassandra Clare,Fiction / Fantasy,2011,4.1
+Clockwork Princess,Cassandra Clare,Fiction / Fantasy,2013,4.0
+The Way of Shadows,Brent Weeks,Fiction / Fantasy,2008,4.2
+Shadow's Edge,Brent Weeks,Fiction / Fantasy,2008,4.1
+Beyond the Shadows,Brent Weeks,Fiction / Fantasy,2008,4.0
+The Black Prism,Brent Weeks,Fiction / Fantasy,2010,4.3
+The Blinding Knife,Brent Weeks,Fiction / Fantasy,2012,4.2
+The Broken Eye,Brent Weeks,Fiction / Fantasy,2014,4.1
+The Blood Mirror,Brent Weeks,Fiction / Fantasy,2016,4.0
+The Burning White,Brent Weeks,Fiction / Fantasy,2019,4.1
+Assassin's Apprentice,Robin Hobb,Fiction / Fantasy,1995,4.3
+Royal Assassin,Robin Hobb,Fiction / Fantasy,1996,4.2
+Assassin's Quest,Robin Hobb,Fiction / Fantasy,1997,4.1
+Ship of Magic,Robin Hobb,Fiction / Fantasy,1998,4.0
+Mad Ship,Robin Hobb,Fiction / Fantasy,1999,3.9
+Ship of Destiny,Robin Hobb,Fiction / Fantasy,2000,4.0
+Fool's Errand,Robin Hobb,Fiction / Fantasy,2001,4.1
+Golden Fool,Robin Hobb,Fiction / Fantasy,2002,4.0
+Fool's Fate,Robin Hobb,Fiction / Fantasy,2003,3.9
+The Lies of Locke Lamora,Scott Lynch,Fiction / Fantasy,2006,4.4
+Red Seas Under Red Skies,Scott Lynch,Fiction / Fantasy,2007,4.2
+The Republic of Thieves,Scott Lynch,Fiction / Fantasy,2013,4.0
+The Thorn of Emberlain,Scott Lynch,Fiction / Fantasy,2017,3.9
+The Bear and the Nightingale,Katherine Arden,Fiction / Fantasy,2017,4.2
+The Girl in the Tower,Katherine Arden,Fiction / Fantasy,2018,4.1
+The Winter of the Witch,Katherine Arden,Fiction / Fantasy,2019,4.0
+The Ten Thousand Doors of January,Alix E. Harrow,Fiction / Fantasy,2019,4.2
+The Once and Future Witches,Alix E. Harrow,Fiction / Fantasy,2020,4.1
+The Priory of the Orange Tree,Samantha Shannon,Fiction / Fantasy,2019,4.3
+The Poppy War,R.F. Kuang,Fiction / Fantasy,2018,4.1
+The Dragon Republic,R.F. Kuang,Fiction / Fantasy,2019,4.0
+The Burning God,R.F. Kuang,Fiction / Fantasy,2020,3.9
+The Fifth Season,N.K. Jemisin,Fiction / Fantasy,2015,4.4
+The Obelisk Gate,N.K. Jemisin,Fiction / Fantasy,2016,4.3
+The Stone Sky,N.K. Jemisin,Fiction / Fantasy,2017,4.2
+The Hundred Thousand Kingdoms,N.K. Jemisin,Fiction / Fantasy,2010,4.1
+The Broken Kingdoms,N.K. Jemisin,Fiction / Fantasy,2010,4.0
+The Kingdom of Gods,N.K. Jemisin,Fiction / Fantasy,2011,3.9
+Who Fears Death,N.K. Jemisin,Fiction / Fantasy,2010,3.8
+The Goblin Emperor,Katherine Addison,Fiction / Fantasy,2014,4.2
+The Witness for the Dead,Katherine Addison,Fiction / Fantasy,2021,4.0
+Jade City,Fonda Lee,Fiction / Fantasy,2017,4.3
+Jade War,Fonda Lee,Fiction / Fantasy,2019,4.2
+Jade Legacy,Fonda Lee,Fiction / Fantasy,2021,4.1
+The Bone Season,Samantha Shannon,Fiction / Fantasy,2013,3.9
+The Mime Order,Samantha Shannon,Fiction / Fantasy,2015,3.8
+The Song Rising,Samantha Shannon,Fiction / Fantasy,2017,3.7
+The Mask Falling,Samantha Shannon,Fiction / Fantasy,2021,3.8
+Six of Crows,Leigh Bardugo,Fiction / Fantasy,2015,4.5
+Crooked Kingdom,Leigh Bardugo,Fiction / Fantasy,2016,4.4
+Ninth House,Leigh Bardugo,Fiction / Fantasy,2019,4.1
+Hell Bent,Leigh Bardugo,Fiction / Fantasy,2022,4.0
+The Invisible Life of Addie LaRue,V.E. Schwab,Fiction / Fantasy,2020,4.2
+Vicious,V.E. Schwab,Fiction / Fantasy,2013,4.1
+Vengeful,V.E. Schwab,Fiction / Fantasy,2018,4.0
+A Darker Shade of Magic,V.E. Schwab,Fiction / Fantasy,2015,4.2
+A Gathering of Shadows,V.E. Schwab,Fiction / Fantasy,2016,4.1
+A Conjuring of Light,V.E. Schwab,Fiction / Fantasy,2017,4.0
+The Near Witch,V.E. Schwab,Fiction / Fantasy,2011,3.8
+The Archived,V.E. Schwab,Fiction / Fantasy,2013,3.9
+The Unbound,V.E. Schwab,Fiction / Fantasy,2014,3.8
+Every Heart a Doorway,Seanan McGuire,Fiction / Fantasy,2016,4.0
+Down Among the Sticks and Bones,Seanan McGuire,Fiction / Fantasy,2017,3.9
+Beneath the Sugar Sky,Seanan McGuire,Fiction / Fantasy,2018,3.8
+In an Absent Dream,Seanan McGuire,Fiction / Fantasy,2019,3.9
+Come Tumbling Down,Seanan McGuire,Fiction / Fantasy,2020,3.8
+Across the Green Grass Fields,Seanan McGuire,Fiction / Fantasy,2021,3.9
+Where the Drowned Girls Go,Seanan McGuire,Fiction / Fantasy,2022,3.7
+Rosemary and Rue,Seanan McGuire,Fiction / Fantasy,2009,4.0
+A Local Habitation,Seanan McGuire,Fiction / Fantasy,2010,3.9
+An Artificial Night,Seanan McGuire,Fiction / Fantasy,2010,3.8
+Late Eclipses,Seanan McGuire,Fiction / Fantasy,2011,3.9
+One Salt Sea,Seanan McGuire,Fiction / Fantasy,2011,3.8
+Ashes of Honor,Seanan McGuire,Fiction / Fantasy,2012,3.9
+Chimes at Midnight,Seanan McGuire,Fiction / Fantasy,2013,4.0
+The Winter Long,Seanan McGuire,Fiction / Fantasy,2014,3.9
+A Red-Rose Chain,Seanan McGuire,Fiction / Fantasy,2015,3.8
+Once Broken Faith,Seanan McGuire,Fiction / Fantasy,2016,3.9
+The Brightest Fell,Seanan McGuire,Fiction / Fantasy,2017,3.8
+Night and Silence,Seanan McGuire,Fiction / Fantasy,2018,3.9
+The Unkindest Tide,Seanan McGuire,Fiction / Fantasy,2019,3.8
+A Killing Frost,Seanan McGuire,Fiction / Fantasy,2020,3.9
+When Sorrows Come,Seanan McGuire,Fiction / Fantasy,2021,3.8
+Be the Serpent,Seanan McGuire,Fiction / Fantasy,2022,3.9
+The Calculating Stars,Mary Robinette Kowal,Science Fiction,2018,4.2
+The Fated Sky,Mary Robinette Kowal,Science Fiction,2018,4.1
+The Relentless Moon,Mary Robinette Kowal,Science Fiction,2020,4.0
+Klara and the Sun,Kazuo Ishiguro,Science Fiction,2021,4.1
+Never Let Me Go,Kazuo Ishiguro,Science Fiction,2005,4.2
+The Remains of the Day,Kazuo Ishiguro,Fiction / Literary,1989,4.3
+An Artist of the Floating World,Kazuo Ishiguro,Fiction / Literary,1986,4.0
+The Buried Giant,Kazuo Ishiguro,Fiction / Literary,2015,3.9
+When We Were Orphans,Kazuo Ishiguro,Fiction / Literary,2000,3.8
+A Pale View of Hills,Kazuo Ishiguro,Fiction / Literary,1982,3.7
+The Unconsoled,Kazuo Ishiguro,Fiction / Literary,1995,3.6
+Recursion,Blake Crouch,Science Fiction,2019,4.2
+Dark Matter,Blake Crouch,Science Fiction,2016,4.3
+The Road,Cormac McCarthy,Fiction / Post-Apocalyptic,2006,4.1
+No Country for Old Men,Cormac McCarthy,Fiction / Western,2005,4.0
+Blood Meridian,Cormac McCarthy,Fiction / Western,1985,3.9
+All the Pretty Horses,Cormac McCarthy,Fiction / Western,1992,4.1
+The Crossing,Cormac McCarthy,Fiction / Western,1994,4.0
+Cities of the Plain,Cormac McCarthy,Fiction / Western,1998,3.9
+Child of God,Cormac McCarthy,Fiction / Literary,1973,3.7
+Outer Dark,Cormac McCarthy,Fiction / Literary,1968,3.8
+Suttree,Cormac McCarthy,Fiction / Literary,1979,3.9
+The Passenger,Cormac McCarthy,Fiction / Literary,2022,3.8
+Stella Maris,Cormac McCarthy,Fiction / Literary,2022,3.7
